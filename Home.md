@@ -4,7 +4,7 @@ This wiki contains documentation about the OS, features and more.
 
 Wiki contents:
 
-Desktop
+[Desktop](https://github.com/simplepro53/lightos/wiki/Desktop)
 
 Browsy
 
